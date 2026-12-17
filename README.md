@@ -135,4 +135,4 @@ Even though the archives are AES-256 encrypted, you should never broadcast custo
 
 
 # Changelog:  
-12/16/2026: Updated using Gemini 4 neon with high thinking.
+12/16/2026: Updated using Gemini 4 neon with high thinking. Update the script on your drive sheet if you already made one.
